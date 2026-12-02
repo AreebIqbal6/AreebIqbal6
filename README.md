@@ -1,122 +1,59 @@
-<div align="center">
+## Delivery pipeline
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · areebiqbal6</sub></p>
-<h1>Areeb Iqbal</h1>
-<h2>FULL STACK AND AI/ML ENGINEER</h2>
-<p>Photographer | Writer 
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=areebiqbal6"><img src="https://www.gitskins.com/api/section/hero?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3D75efab5e2619b202db202579fbb45f6bf13d561b%26v%3D4" alt="areebiqbal6 hero visual" /></a>
+</p>
+
+**Areeb Iqbal** · Frontend or full-stack engineer
+
+## Operating principles
+
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = Karachi
+PUBLIC_REPOS = 16
+COMMUNITY   = 5 followers</code></pre>
+
+Photographer | Writer 
 20
-🇵🇰</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Karachi</sub></p>
-<p><a href="https://github.com/areebiqbal6">GitHub</a> &nbsp;·&nbsp; <a href="https://hocpublications.com/book/love-untold-by-areeb-iqbal/">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/portrait?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3Ddb74a93ebd7ebdd35c5c5d2e2fcfb029dc051bce%26v%3D4&color=1&v=recruiter-portrait-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/portrait?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3Ddb74a93ebd7ebdd35c5c5d2e2fcfb029dc051bce%26v%3D4&color=1&v=recruiter-portrait-1&mode=dark" width="240px" alt="Areeb Iqbal animated colored ASCII portrait" />
-</picture>
-</td>
-</tr>
-</table>
-</div>
+🇵🇰
 
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · TypeScript · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 1 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>465 contributions · 49 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Photographer | Writer 
-20
-🇵🇰</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>465</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>5</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+## Uptime in motion
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3Ddb74a93ebd7ebdd35c5c5d2e2fcfb029dc051bce%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3Ddb74a93ebd7ebdd35c5c5d2e2fcfb029dc051bce%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Areeb Iqbal GitHub proof metrics" />
-</picture>
+  <img src="https://www.gitskins.com/api/section/heatmap?username=areebiqbal6&theme=github-dark" alt="areebiqbal6 contribution activity" />
 </p>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3Ddb74a93ebd7ebdd35c5c5d2e2fcfb029dc051bce%26v%3D4&repos=areebiqbal6%2FAreebIqbal6%2Careebiqbal6%2FSE-458-OS-LAB-SUBMISSION%2Careebiqbal6%2Fargstyle-shopify-store%2Careebiqbal6%2FLaboratory-Info-Management-System-&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3Ddb74a93ebd7ebdd35c5c5d2e2fcfb029dc051bce%26v%3D4&repos=areebiqbal6%2FAreebIqbal6%2Careebiqbal6%2FSE-458-OS-LAB-SUBMISSION%2Careebiqbal6%2Fargstyle-shopify-store%2Careebiqbal6%2FLaboratory-Info-Management-System-&v=recruiter-projects-1&mode=dark" width="100%" alt="Areeb Iqbal selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/AreebIqbal6/AreebIqbal6">AreebIqbal6</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/AreebIqbal6/AreebIqbal6">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/AreebIqbal6/SE-458-OS-LAB-SUBMISSION">SE-458-OS-LAB-SUBMISSION</a></h3><p>SE-458 Operating Systems lab work and assignments completed by Areeb Iqbal.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/AreebIqbal6/argstyle-shopify-store">argstyle-shopify-store</a></h3><p>a professional shopify store made for ARG STYLE</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/AreebIqbal6/Laboratory-Info-Management-System-">Laboratory-Info-Management-System-</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
+## Service signals
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3Ddb74a93ebd7ebdd35c5c5d2e2fcfb029dc051bce%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3Ddb74a93ebd7ebdd35c5c5d2e2fcfb029dc051bce%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Areeb Iqbal technology stack" />
-</picture>
+  <img src="https://www.gitskins.com/api/section/stats?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3D75efab5e2619b202db202579fbb45f6bf13d561b%26v%3D4" alt="areebiqbal6 stats visual" />
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>48% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>38% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
-</tr>
-</table>
+<p><code>1,076 contributions</code> · <code>4 day streak</code></p>
 
-<h2>Consistency signal</h2>
+## Infrastructure shipped
+
+- **[J.A.R.V.I.S](https://github.com/AreebIqbal6/J.A.R.V.I.S)** — J.A.R.V.I.S. Mark III is a Phase 3 Autonomous AI Agent built on a pure-Python architecture. This system provides offline wake-word detection, PC automation, data generation (Excel, DBs, PPTs), local network control (Dawlance TV ADB), and a multi-threaded Sentry loop for real-time monitoring of emails, phone notifications, and Spotify. · ⭐ 2
+- **[ALI-HAIDER-INDUSTRIES](https://github.com/AreebIqbal6/ALI-HAIDER-INDUSTRIES)** — Real-time digital twin and SCADA dashboard for Ali Haider Industries. This IIoT system aggregates live telemetry from 36 heterogeneous textile looms using dual-protocol edge gateways to stream RPM, downtime, and efficiency data instantly to a cloud backend. · ⭐ 1
+- **[AreebIqbal6](https://github.com/AreebIqbal6/AreebIqbal6)** — Featured public work · ⭐ 1
+- **[MAXIM-ERP](https://github.com/AreebIqbal6/MAXIM-ERP)** — Featured public work · ⭐ 0
+- **[AEGIS](https://github.com/AreebIqbal6/AEGIS)** — Autonomous vulnerability repair &amp; formal verification engine in CI/CD. Localizes AST taint sinks with Tree-sitter, synthesizes surgical patches, and mathematically proves safety with Microsoft Z3 before dispatching verified PRs. · ⭐ 0
+- **[ARG-WEBSITE](https://github.com/AreebIqbal6/ARG-WEBSITE)** — Featured public work · ⭐ 0
+
+## Platform toolkit
+
+<p><code>areebiqbal6@github:~$ toolbox --list</code></p>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3Ddb74a93ebd7ebdd35c5c5d2e2fcfb029dc051bce%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3Ddb74a93ebd7ebdd35c5c5d2e2fcfb029dc051bce%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Areeb Iqbal contribution activity" />
-</picture>
+  <img src="https://www.gitskins.com/api/section/stack?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3D75efab5e2619b202db202579fbb45f6bf13d561b%26v%3D4" alt="areebiqbal6 stack visual" />
 </p>
 
-<hr />
+## Keep it moving
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/areebiqbal6">GitHub</a><br /><a href="https://hocpublications.com/book/love-untold-by-areeb-iqbal/">Website</a></td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=areebiqbal6&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115610718%3Fu%3D75efab5e2619b202db202579fbb45f6bf13d561b%26v%3D4" alt="areebiqbal6 social visual" />
+</p>
 
-<p align="center"><sub>Areeb Iqbal · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<a href="https://github.com/areebiqbal6">GitHub</a> · <a href="https://hocpublications.com/book/love-untold-by-areeb-iqbal/">Website</a>
+
+<p align="center"><sub>Areeb Iqbal · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=areebiqbal6">GitSkins</a></sub></p>
